@@ -1,11 +1,10 @@
 /* eslint-disable react/jsx-no-target-blank */
 
-const title = "About azmrif.dev";
-const desc =
-  "azmrif.dev is the personal brand and eCommerce showcase of A. Z. M. Arif.";
-const ItemTitle = "Explore";
-const quickTitle = "Quick Links";
-const tweetTitle = "Brand Updates";
+const title = 'About azmarif.dev';
+const desc = 'azmarif.dev is the personal brand and eCommerce showcase of A. Z. M. Arif.';
+const ItemTitle = 'Explore';
+const quickTitle = 'Quick Links';
+const tweetTitle = 'Brand Updates';
 
 const addressList = [
     {
@@ -18,9 +17,9 @@ const addressList = [
     },
     {
         iconName: 'icofont-envelope',
-        text: 'hello@azmrif.dev',
+        text: 'hello@azmarif.dev',
     },
-]
+];
 
 const socialList = [
     {
@@ -48,7 +47,7 @@ const socialList = [
         siteLink: '#',
         className: 'pinterest',
     },
-]
+];
 
 const ItemList = [
     {
@@ -74,8 +73,8 @@ const ItemList = [
     {
         text: 'FAQs',
         link: '/about',
-    }
-]
+    },
+];
 
 const quickList = [
     {
@@ -102,18 +101,34 @@ const quickList = [
         text: 'Terms of Use',
         link: '#',
     },
-]
+];
 
 const tweetList = [
     {
         iconName: 'icofont-twitter',
-        desc: <p>A. Z. M. Arif <a href="https://azmrif.dev" target="_blank">@azmrif.dev</a> Fresh products and clean UI updates are live now.</p>,
+        desc: (
+            <p>
+                A. Z. M. Arif{' '}
+                <a href="https://azmarif.dev" target="_blank">
+                    @azmarif.dev
+                </a>{' '}
+                Fresh products and clean UI updates are live now.
+            </p>
+        ),
     },
     {
         iconName: 'icofont-twitter',
-        desc: <p>A. Z. M. Arif <a href="https://azmrif.dev" target="_blank">@azmrif.dev</a> Building a faster, better shopping experience every week.</p>,
+        desc: (
+            <p>
+                A. Z. M. Arif{' '}
+                <a href="https://azmarif.dev" target="_blank">
+                    @azmarif.dev
+                </a>{' '}
+                Building a faster, better shopping experience every week.
+            </p>
+        ),
     },
-]
+];
 
 const footerbottomList = [
     {
@@ -132,114 +147,131 @@ const footerbottomList = [
         text: 'Contact',
         link: '/contact',
     },
-]
+];
 
 const Footer = () => {
-  return (
-    <footer className="style-2">
-    <div className="footer-top dark-view padding-tb">
-        <div className="container">
-            <div className="row g-4 row-cols-xl-4 row-cols-sm-2 row-cols-1 justify-content-center">
-                <div className="col">
-                    <div className="footer-item our-address">
-                        <div className="footer-inner">
-                            <div className="footer-content">
-                                <div className="title">
-                                    <h4>{title}</h4>
-                                </div>
-                                <div className="content">
-                                    <p>{desc}</p>
-                                    <ul className="lab-ul office-address">
-                                        {addressList.map((val, i) => (
-                                            <li key={i}><i className={val.iconName}></i>{val.text}</li>
-                                        ))}
-                                    </ul>
-                                    <ul className="lab-ul social-icons">
-                                        {socialList.map((val, i) => (
-                                            <li key={i}>
-                                                <a href={val.siteLink} className={val.className}><i className={val.iconName}></i></a>
-                                            </li>
-                                        ))}
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div className="col">
-                    <div className="footer-item">
-                        <div className="footer-inner">
-                            <div className="footer-content">
-                                <div className="title">
-                                    <h4>{ItemTitle}</h4>
-                                </div>
-                                <div className="content">
-                                    <ul className="lab-ul">
-                                        {ItemList.map((val, i) => (
-                                            <li key={i}><a href={val.link}>{val.text}</a></li>
-                                        ))}
-                                    </ul>
+    return (
+        <footer className="style-2">
+            <div className="footer-top dark-view padding-tb">
+                <div className="container">
+                    <div className="row g-4 row-cols-xl-4 row-cols-sm-2 row-cols-1 justify-content-center">
+                        <div className="col">
+                            <div className="footer-item our-address">
+                                <div className="footer-inner">
+                                    <div className="footer-content">
+                                        <div className="title">
+                                            <h4>{title}</h4>
+                                        </div>
+                                        <div className="content">
+                                            <p>{desc}</p>
+                                            <ul className="lab-ul office-address">
+                                                {addressList.map((val, i) => (
+                                                    <li key={i}>
+                                                        <i className={val.iconName}></i>
+                                                        {val.text}
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                            <ul className="lab-ul social-icons">
+                                                {socialList.map((val, i) => (
+                                                    <li key={i}>
+                                                        <a href={val.siteLink} className={val.className}>
+                                                            <i className={val.iconName}></i>
+                                                        </a>
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                </div>
-                <div className="col">
-                    <div className="footer-item">
-                        <div className="footer-inner">
-                            <div className="footer-content">
-                                <div className="title">
-                                    <h4>{quickTitle}</h4>
-                                </div>
-                                <div className="content">
-                                    <ul className="lab-ul">
-                                        {quickList.map((val, i) => (
-                                            <li key={i}><a href={val.link}>{val.text}</a></li>
-                                        ))}
-                                    </ul>
+                        <div className="col">
+                            <div className="footer-item">
+                                <div className="footer-inner">
+                                    <div className="footer-content">
+                                        <div className="title">
+                                            <h4>{ItemTitle}</h4>
+                                        </div>
+                                        <div className="content">
+                                            <ul className="lab-ul">
+                                                {ItemList.map((val, i) => (
+                                                    <li key={i}>
+                                                        <a href={val.link}>{val.text}</a>
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                </div>
-                <div className="col">
-                    <div className="footer-item twitter-post">
-                        <div className="footer-inner">
-                            <div className="footer-content">
-                                <div className="title">
-                                    <h4>{tweetTitle}</h4>
+                        <div className="col">
+                            <div className="footer-item">
+                                <div className="footer-inner">
+                                    <div className="footer-content">
+                                        <div className="title">
+                                            <h4>{quickTitle}</h4>
+                                        </div>
+                                        <div className="content">
+                                            <ul className="lab-ul">
+                                                {quickList.map((val, i) => (
+                                                    <li key={i}>
+                                                        <a href={val.link}>{val.text}</a>
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div className="content">
-                                    <ul className="lab-ul">
-                                        {tweetList.map((val, i) => (
-                                            <li key={i}>
-                                                <i className={val.iconName}></i>
-                                                {val.desc}
-                                            </li>
-                                        ))}
-                                    </ul>
+                            </div>
+                        </div>
+                        <div className="col">
+                            <div className="footer-item twitter-post">
+                                <div className="footer-inner">
+                                    <div className="footer-content">
+                                        <div className="title">
+                                            <h4>{tweetTitle}</h4>
+                                        </div>
+                                        <div className="content">
+                                            <ul className="lab-ul">
+                                                {tweetList.map((val, i) => (
+                                                    <li key={i}>
+                                                        <i className={val.iconName}></i>
+                                                        {val.desc}
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
-    <div className="footer-bottom">
-        <div className="container">
-            <div className="section-wrapper">
-                <p>&copy; {new Date().getFullYear()} <a href="https://azmrif.dev" target="_blank">azmrif.dev</a> by A. Z. M. Arif</p>
-                <div className="footer-bottom-list">
-                    {footerbottomList.map((val, i) => (
-                        <a href={val.link} key={i}>{val.text}</a>
-                    ))}
+            <div className="footer-bottom">
+                <div className="container">
+                    <div className="section-wrapper">
+                        <p>
+                            &copy; {new Date().getFullYear()}{' '}
+                            <a href="https://azmarif.dev" target="_blank">
+                                azmarif.dev
+                            </a>{' '}
+                            by A. Z. M. Arif
+                        </p>
+                        <div className="footer-bottom-list">
+                            {footerbottomList.map((val, i) => (
+                                <a href={val.link} key={i}>
+                                    {val.text}
+                                </a>
+                            ))}
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </div>
-</footer>
-  )
-}
+        </footer>
+    );
+};
 
-export default Footer
+export default Footer;
